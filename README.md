@@ -1,5 +1,7 @@
 # QIE Blockchain
 
+**QIE (pronounced "chie")** is a digital trust and economic ecosystem that owns its blockchain infrastructure. This repository contains the source code of QIE Blockchain, an EVM-compatible Layer 1 built on the Cosmos SDK and CometBFT.
+
 **QIE Blockchain** is a high-performance, EVM-compatible blockchain built for scalability, interoperability, and developer-friendly decentralized application deployment.
 
 It provides fast consensus, low transaction costs, and cross-chain capabilities to support next-generation Web3 infrastructure and applications.
@@ -122,12 +124,19 @@ make test
 
 ## 📡 Network Information
 
-| Parameter           | Value          |
-| ------------------- | -------------- |
-| **Chain ID**        | `qie_1990-1`   |
-| **Token Symbol**    | `QIE`          |
-| **Consensus**       | CometBFT       |
-| **Smart Contracts** | EVM Compatible |
+| Parameter | QIE Mainnet | QIE Testnet |
+| --- | --- | --- |
+| **Cosmos chain ID** | `qie_1990-1` | — |
+| **EVM chain ID** | 1990 (`0x7c6`) | 1983 (`0x7bf`) |
+| **Token Symbol** | QIE | QIE |
+| **Consensus** | CometBFT | CometBFT |
+| **Smart Contracts** | EVM compatible | EVM compatible |
+| **JSON-RPC** | https://rpc1mainnet.qie.digital | https://rpc1testnet.qie.digital |
+| **Explorer** | [mainnet.qie.digital](https://mainnet.qie.digital/) | [testnet.qie.digital](https://testnet.qie.digital/) |
+
+### Official node binaries
+
+Prebuilt mainnet `qied` binaries are published as releases in [qieadmin/qiev3-mainnet](https://github.com/qieadmin/qiev3-mainnet). The latest is [v7](https://github.com/qieadmin/qiev3-mainnet/releases/tag/v7); see the [release changelog](https://github.com/qieadmin/qiev3-mainnet/blob/main/CHANGELOG.md). The mainnet genesis file is in [qieadmin/qie](https://github.com/qieadmin/qie).
 
 ---
 
@@ -158,8 +167,9 @@ See the `LICENSE` file for full details.
 ## 📬 Contact & Resources
 
 * GitHub: https://github.com/qieadmin/QIE-Blockchain
-* Website: https://qie.digital
+* About QIE Blockchain: https://www.qie.digital
 * Documentation: https://docs.qie.digital
+* Security reports: see [SECURITY.md](SECURITY.md) (email info@qie.digital)
 
 ---
 
